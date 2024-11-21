@@ -3,7 +3,9 @@
 * every account can be both a buyer and a seller 
   * will affect admin vs. user credentials
   * possibly add a new tier of credentials
-* create a page to upload site images
+* create a config page
+  * to upload site images
+  * any other config related items
   * available only to admin
 * create narratives to engage in market transactions
  
